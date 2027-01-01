@@ -86,7 +86,7 @@ const userController = (User) => {
       userName: userToFind.userName,
     };
 
-    return jwt.sign(payload, 'secret', {expiresIn: '12h'})
+    return jwt.sign(payload, process.env.JWT_SECRET, {expiresIn: '12h'})
   };
 
 
